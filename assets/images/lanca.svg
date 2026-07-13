@@ -1,0 +1,10 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Haste da lança -->
+  <rect x="45" y="10" width="10" height="60" fill="#E0E0E0" />
+  <!-- Ponta (Lâmina invertida) -->
+  <path d="M50 10L30 30L50 20L70 30L50 10Z" fill="#B0BEC5" />
+  <!-- Base da lança -->
+  <rect x="40" y="70" width="20" height="10" fill="#263238" />
+  <!-- Detalhes de corrente/tecido (estilo Toji) -->
+  <rect x="47" y="30" width="6" height="20" fill="#BDBDBD" />
+</svg>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "260681576977",
+    "project_id": "contratodotoji",
+    "storage_bucket": "contratodotoji.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:260681576977:android:ceeb7ec6b37ef2a364b7b0",
+        "android_client_info": {
+          "package_name": "com.example.contrato_do_toji"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb0aSH8YPtREL2LlwhPY2Ai-ir4kmcGDs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
